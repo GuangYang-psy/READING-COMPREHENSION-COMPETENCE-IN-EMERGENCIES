@@ -19,8 +19,6 @@ Low-emergency group dataset for the personality-pattern similarity analysis, in 
 MATLAB (R2016a) script for the personality-pattern similarity analysis. For each dataset, it computes the Euclidean distance and Spearman similarity between each participant and the reference (less-achieving reader) profile, then correlates these with reading performance.
 - 4 Analysis/mediation.spv
 IBM SPSS Statistics 26 output for the mediation analysis using PROCESS 4.1 (Model 4, 5000 bootstrap samples), testing pupil diameter as a mediator of the effect of emergency situation on fixation count.
-- 2 RawData/eyemovement_data.7z
-Compressed archive of the raw eye-tracking data.
 - 2 RawData/Chinese Big Five Personality Inventory Brief Version.xlsx
 Raw item-level responses to the Chinese Big Five Personality Inventory Brief Version (CBF-PI-B).
 - 2 RawData/emotional regulation questionnaire.xlsx
@@ -49,10 +47,6 @@ Questionnaire instrument (Self-Control Scale).
 Materials and instructions for the reading fluency task.
 - 1 Materials and Methods/2 ExperimentPrograms/informed consent.pdf
 Informed consent form.
-- 1 Materials and Methods/2 ExperimentPrograms/high_emergency task/
-Experiment program for the high-emergency reading task.
-- 1 Materials and Methods/2 ExperimentPrograms/low_emergency task/
-Experiment program for the low-emergency reading task.
 - 1 Materials and Methods/2 ExperimentPrograms/GonoGo/, N-back/, Simon Task/, Stroop/, digit span backward task/
 Experiment programs for the Day-1 cognitive tasks.
 # 3 Data and Analysis
